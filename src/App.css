@@ -1,0 +1,22 @@
+#container{
+  text-align: center;
+  border: 2px solid rgba(134, 130, 130, 0.651);
+  width: fit-content; 
+  padding: 50px;
+  margin:auto;
+  border-radius: 10px;
+  box-shadow: 20px 20px 20px 20px rgb(176, 141, 147);
+
+
+}
+.btn{
+  font-size: 1.5rem;
+  padding: 10px 10px;
+  background-color: rgba(0, 0, 255, 0.508);
+  color: white;
+  border: none;
+  border-radius:6px ;
+}
+#react-img{
+  width: 4rem;
+}
